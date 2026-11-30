@@ -110,6 +110,55 @@ export default function About() {
               </div>
             </motion.div>
           </div>
+
+          {/* Enric Pisa */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              className="lg:col-span-5"
+            >
+              <div className="aspect-[4/5] rounded-2xl overflow-hidden glass-card border border-white/10 relative group">
+                <img
+                  src="/assets/images/enric-pisa.jpeg"
+                  alt="Enric Pisa — Fisioterapeuta en Podofisio Clinic Terrassa"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent opacity-80" />
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              className="lg:col-span-7"
+            >
+              <h3 className="font-headline text-4xl font-bold text-white mb-2">Enric Pisa</h3>
+              <p className="font-label text-xs uppercase tracking-[0.3em] text-secondary font-bold mb-8">Fisioterapeuta y futuro podólogo</p>
+
+              <div className="space-y-6 text-on-surface-variant text-lg font-light leading-relaxed">
+                <p>
+                  Mi práctica clínica nace de la curiosidad por entender cómo nos movemos y por qué aparece el dolor. Dedico especial atención al análisis de los patrones funcionales y la biomecánica de la extremidad inferior, entendiendo que la forma en que el pie interactúa con el suelo puede influir en el funcionamiento de la rodilla, la cadera o la región lumbar.
+                </p>
+                <p>
+                  Mi formación en neurociencia me permite ampliar esta perspectiva e integrar el papel del sistema nervioso en el movimiento, el dolor y la capacidad de adaptación del cuerpo ante las diferentes cargas. Actualmente, también curso el Grado en Podología, con el objetivo de ampliar mis conocimientos sobre la biomecánica del pie y su relación con el conjunto del aparato locomotor, integrando ambas disciplinas en mi razonamiento clínico.
+                </p>
+                <p>
+                  Mi objetivo no es únicamente aliviar los síntomas, sino comprender qué hay detrás de ellos y acompañar a cada paciente en un proceso de recuperación que le permita volver a moverse con confianza, seguridad y autonomía.
+                </p>
+                <p>
+                  Conocí el proyecto de Podofisio Clinic buscando un profesional de la podología de confianza con quien colaborar. Desde las primeras conversaciones con Eric y Martina, descubrí que compartíamos una misma manera de entender la salud: desde el conocimiento, el trabajo multidisciplinar y la ilusión por ofrecer una atención cercana, rigurosa y de calidad.
+                </p>
+                <p>
+                  Hoy formo parte de un equipo que comparte mi manera de entender la fisioterapia: comprender antes de tratar y trabajar conjuntamente para conseguir una recuperación funcional y duradera.
+                </p>
+              </div>
+            </motion.div>
+          </div>
         </div>
       </div>
     </section>
