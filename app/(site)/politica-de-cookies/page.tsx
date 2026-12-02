@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import LegalPage from "../../src/components/LegalPage";
-import CookieSettingsButton from "../../src/components/CookieSettingsButton";
+import LegalPage from "@/src/components/LegalPage";
+import CookieSettingsButton from "@/src/components/CookieSettingsButton";
 
 export const metadata: Metadata = {
   title: "Política de cookies",
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <LegalPage title="Política de cookies" updated="9 de octubre de 2026">
+    <LegalPage title="Política de cookies" updated="2 de diciembre de 2026">
       <p>
         En cumplimiento del artículo 22.2 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la
         Información y de Comercio Electrónico (LSSICE), le informamos sobre las cookies y tecnologías similares que
@@ -73,7 +73,10 @@ export default function Page() {
             <tr>
               <td>YouTube (modo de privacidad mejorada, youtube-nocookie.com)</td>
               <td>Google Ireland Ltd.</td>
-              <td>Reproducir el vídeo de presentación de la clínica en la portada.</td>
+              <td>
+                Reproducir el vídeo de presentación de la clínica en la portada y los vídeos de las páginas de
+                formación (en estas, solo cuando usted pulsa el botón de reproducir).
+              </td>
               <td>
                 <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener noreferrer">
                   Política de cookies de Google
@@ -89,6 +92,40 @@ export default function Page() {
                   Política de privacidad de Google
                 </a>
               </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Publicidad (solo con su consentimiento)</h3>
+      <p>
+        En las páginas de campaña (por ejemplo, la de la formación con el Dr. Ares) usamos el píxel de Meta para
+        saber cuántas visitas y contactos llegan desde nuestros anuncios en Facebook e Instagram. No se carga hasta
+        que usted acepta la categoría “Publicidad” en el aviso de cookies.
+      </p>
+      <div className="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Servicio y cookies</th>
+              <th>Titular</th>
+              <th>Finalidad</th>
+              <th>Duración</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Píxel de Meta (_fbp, fr)</td>
+              <td>Meta Platforms Ireland Ltd.</td>
+              <td>
+                Medir las visitas y los contactos que llegan desde los anuncios de Podofisio Clinic y mostrar esos
+                anuncios a personas interesadas. Más información en la{" "}
+                <a href="https://www.facebook.com/privacy/policies/cookies/" target="_blank" rel="noopener noreferrer">
+                  política de cookies de Meta
+                </a>
+                .
+              </td>
+              <td>Hasta 90 días</td>
             </tr>
           </tbody>
         </table>
@@ -112,7 +149,8 @@ export default function Page() {
       <p>
         También puede bloquear o eliminar las cookies desde la configuración de su navegador. Si rechaza los
         contenidos de terceros, la web seguirá funcionando con normalidad; solo dejará de mostrarse el vídeo de la
-        portada y el mapa, que podrá abrir directamente en Google Maps.
+        portada y el mapa, que podrá abrir directamente en Google Maps. Si rechaza la publicidad, no se cargará el
+        píxel de Meta y la web funcionará igual.
       </p>
 
       <h2>Más información</h2>

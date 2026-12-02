@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import ContactPage from "../../src/views/ContactPage";
+import ContactPage from "@/src/views/ContactPage";
 
 export const metadata: Metadata = {
   title: "Pide tu Cita - Podología y Fisioterapia en Terrassa",

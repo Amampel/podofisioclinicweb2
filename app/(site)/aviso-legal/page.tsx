@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import LegalPage from "../../src/components/LegalPage";
+import LegalPage from "@/src/components/LegalPage";
 
 export const metadata: Metadata = {
   title: "Aviso legal",

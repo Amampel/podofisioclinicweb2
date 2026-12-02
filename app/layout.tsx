@@ -3,9 +3,6 @@ import { Inter, Manrope } from "next/font/google";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/react";
 import "../src/index.css";
-import Navbar from "../src/components/Navbar";
-import Footer from "../src/components/Footer";
-import FloatingActions from "../src/components/FloatingActions";
 import CookieBanner from "../src/components/CookieBanner";
 
 // next/font descarga las fuentes en el build y las sirve desde el propio dominio:
@@ -153,15 +150,12 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <div className="min-h-screen bg-background flex flex-col">
-          <Navbar />
-          <main className="flex-grow pt-20">{children}</main>
-          <Footer />
-          <FloatingActions />
-          <CookieBanner />
-          <SpeedInsights />
-          <Analytics />
-        </div>
+        {/* El menú, el pie y los botones flotantes viven en app/(site)/layout.tsx.
+            Las landings de campaña (p. ej. /curso-cirugia-rodilla) van sin ellos. */}
+        {children}
+        <CookieBanner />
+        <SpeedInsights />
+        <Analytics />
       </body>
     </html>
   );

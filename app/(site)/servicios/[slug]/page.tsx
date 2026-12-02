@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { services, getService } from "../../../src/lib/service-data";
-import ServiceDetail from "../../../src/components/ServiceDetail";
+import { services, getService } from "@/src/lib/service-data";
+import ServiceDetail from "@/src/components/ServiceDetail";
 
 // ── Static params ────────────────────────────────────────────────────────────
 

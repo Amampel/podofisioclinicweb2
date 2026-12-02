@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import AboutPage from "../../src/views/AboutPage";
+import AboutPage from "@/src/views/AboutPage";
 
 export const metadata: Metadata = {
   title: "Nuestro Equipo de Podólogos y Fisioterapeutas en Terrassa",
