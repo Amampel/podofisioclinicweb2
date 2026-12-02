@@ -76,10 +76,10 @@ export default function CursoAresPage() {
       <main>
         {/* 1 · Portada */}
         <section className="relative">
-          <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 pb-14 pt-10 md:grid-cols-[1.15fr_0.85fr] md:gap-14 md:px-8 md:pb-24 md:pt-16">
+          <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 pb-14 pt-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14 md:px-8 md:pb-24 md:pt-16">
             <div>
               <p className={eyebrow}>Formación presencial · {CURSO.lugar.ciudad}</p>
-              <h1 className="mt-5 font-headline text-[2.55rem] font-extrabold leading-[0.95] tracking-tighter text-white text-glow sm:text-6xl md:text-7xl">
+              <h1 className="mt-5 font-headline text-[clamp(2rem,12vw,2.55rem)] font-extrabold leading-[0.95] tracking-tighter text-white text-glow sm:text-6xl lg:text-7xl">
                 Cirugía de rodilla.
                 <span className="mt-1 block text-secondary">Del quirófano a la rehabilitación.</span>
               </h1>
@@ -93,9 +93,9 @@ export default function CursoAresPage() {
                   { k: "Duración", v: CURSO.duracion },
                   { k: "Lugar", v: CURSO.lugar.ciudad },
                 ].map((item, i) => (
-                  <div key={item.k} className={i === 0 ? "py-4 pr-3" : "px-3 py-4 md:px-5"}>
+                  <div key={item.k} className={i === 0 ? "py-4 pr-2 sm:pr-3" : "px-2 py-4 sm:px-3 md:px-5"}>
                     <dt className="text-[10px] font-bold uppercase tracking-widest text-neutral-500">{item.k}</dt>
-                    <dd className="mt-1 font-headline text-[15px] font-bold text-white sm:text-lg">{item.v}</dd>
+                    <dd className="mt-1 font-headline text-[13px] font-bold text-white min-[360px]:text-[15px] sm:text-lg">{item.v}</dd>
                   </div>
                 ))}
               </dl>
@@ -114,14 +114,14 @@ export default function CursoAresPage() {
               </p>
             </div>
 
-            <figure className="relative mx-auto w-full max-w-md md:max-w-none">
+            <figure className="relative mx-auto w-full max-w-md lg:max-w-none">
               <div className="relative aspect-[94/90] overflow-hidden rounded-2xl border border-white/10 shadow-2xl">
                 <Image
                   src="/assets/curso/dr-oscar-ares.jpg"
                   alt="El Dr. Óscar Ares, traumatólogo, explicando una maqueta de rodilla"
                   fill
                   priority
-                  sizes="(min-width: 768px) 440px, 100vw"
+                  sizes="(min-width: 1024px) 440px, 448px"
                   className="object-cover"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-black/85 to-transparent" />
