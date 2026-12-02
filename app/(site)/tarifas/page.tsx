@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import PricingPage from "../../src/views/PricingPage";
+import PricingPage from "@/src/views/PricingPage";
 
 export const metadata: Metadata = {
   title: "Precios y Tarifas de Podología y Fisioterapia en Terrassa",

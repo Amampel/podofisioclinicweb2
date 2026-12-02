@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Home from "../src/views/Home";
+import Home from "@/src/views/Home";
 
 const faqJsonLd = {
   "@context": "https://schema.org",

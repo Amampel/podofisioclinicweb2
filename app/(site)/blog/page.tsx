@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import BlogPage from "../../src/views/BlogPage";
+import BlogPage from "@/src/views/BlogPage";
 
 export const metadata: Metadata = {
   title: "Blog de Podología y Fisioterapia en Terrassa",

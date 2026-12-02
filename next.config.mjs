@@ -43,6 +43,12 @@ const nextConfig = {
         destination: "/blog/radiofrecuencia-diatermia-fisioterapia",
         permanent: true,
       },
+      // Atajo para la campaña del curso del Dr. Ares (temporal: el slug /curso puede servir a otros cursos).
+      {
+        source: "/curso",
+        destination: "/curso-cirugia-rodilla",
+        permanent: false,
+      },
       {
         source: "/:path*",
         has: [
