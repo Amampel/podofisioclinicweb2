@@ -11,8 +11,8 @@ export const CURSO = {
   edicion: "Primera edición",
   duracion: "2 horas",
   formato: "Sesión teórico-clínica",
-  // ⚠️ La imagen de precios dice «viernes 4 de diciembre de 2026» y el PDF «22 de enero de 2027».
-  // Confirmar con Maykel antes de publicar. Para cambiarla basta con tocar este bloque.
+  // La imagen de precios decía «viernes 4 de diciembre de 2026» y el PDF «22 de enero de 2027»:
+  // confirmada la de enero (Adrià, 2-dic-2026). Para cambiarla basta con tocar este bloque.
   fecha: {
     iso: "2027-01-22",
     larga: "Viernes 22 de enero de 2027",
